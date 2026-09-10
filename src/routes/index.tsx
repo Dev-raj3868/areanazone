@@ -11,7 +11,7 @@ import heroImage from "@/assets/arena-hero.jpg";
 import interiorImage from "@/assets/arena-interior.jpg";
 import trainingImage from "@/assets/arena-training.jpg";
 import equipmentImage from "@/assets/arena-equipment.jpg";
-import socialAsset from "@/assets/fitnesswithsumit-followers.png.asset.json";
+import socialImage from "@/assets/arena-followers.jpg";
 
 const description = "Arena Zone Fitness Club in Kasna, Greater Noida. Train with quality equipment, supportive trainers and a motivating fitness environment.";
 
@@ -134,7 +134,7 @@ function Hero() {
         </div>
       </div>
       <div className={`hero-slide slide-two ${slide === 1 ? "active" : ""}`} aria-hidden={slide !== 1}>
-        <img src={socialAsset.url} alt="Sumit Sharma celebrating more than two thousand Instagram followers" width={1672} height={941} />
+        <img src={socialImage} alt="Sumit Sharma celebrating more than two thousand Instagram followers" width={1672} height={941} />
         <div className="hero-shade social-shade" />
         <div className="page-shell social-hero-content">
           <p className="eyebrow">Thank you for the support</p><h2>2K+ <span>Followers</span></h2>
@@ -166,7 +166,7 @@ function About() {
 }
 
 function Trainer() {
-  return <section id="trainer" className="section trainer-section"><div className="page-shell trainer-grid"><Reveal className="trainer-visual"><img src={socialAsset.url} alt="Fitness trainer Sumit Sharma flexing in a 2K followers celebration graphic" width={1672} height={941} loading="lazy" /></Reveal><Reveal className="trainer-copy"><SectionHeading label="Meet your trainer" title="Train with purpose. Grow with consistency." align="left" /><h3>Sumit Sharma</h3><p className="trainer-role">Fitness Trainer · <a href={business.instagram} target="_blank" rel="noreferrer">@fitnesswithsumit__</a></p><p className="trainer-bio">🏋️ Fitness | Discipline | Growth<br />Consistency is the key 🔑</p><blockquote>Follow the journey.<br />Stay consistent.<br />Keep growing.</blockquote><div className="button-row"><Button asChild><a href={business.instagram} target="_blank" rel="noreferrer"><Instagram /> Follow on Instagram</a></Button><Button variant="outline" asChild><a href={business.youtube} target="_blank" rel="noreferrer"><Youtube /> Watch on YouTube</a></Button></div><p className="managed">Managed by <a href={business.management} target="_blank" rel="noreferrer">@yashxrathi1_</a></p></Reveal></div></section>;
+  return <section id="trainer" className="section trainer-section"><div className="page-shell trainer-grid"><Reveal className="trainer-visual"><img src={socialImage} alt="Fitness trainer Sumit Sharma flexing in a 2K followers celebration graphic" width={1672} height={941} loading="lazy" /></Reveal><Reveal className="trainer-copy"><SectionHeading label="Meet your trainer" title="Train with purpose. Grow with consistency." align="left" /><h3>Sumit Sharma</h3><p className="trainer-role">Fitness Trainer · <a href={business.instagram} target="_blank" rel="noreferrer">@fitnesswithsumit__</a></p><p className="trainer-bio">🏋️ Fitness | Discipline | Growth<br />Consistency is the key 🔑</p><blockquote>Follow the journey.<br />Stay consistent.<br />Keep growing.</blockquote><div className="button-row"><Button asChild><a href={business.instagram} target="_blank" rel="noreferrer"><Instagram /> Follow on Instagram</a></Button><Button variant="outline" asChild><a href={business.youtube} target="_blank" rel="noreferrer"><Youtube /> Watch on YouTube</a></Button></div><p className="managed">Managed by <a href={business.management} target="_blank" rel="noreferrer">@yashxrathi1_</a></p></Reveal></div></section>;
 }
 
 function Benefits() {
@@ -201,7 +201,7 @@ function Reviews() {
 }
 
 function SocialSection() {
-  return <section className="section social-section"><div className="page-shell social-grid"><Reveal className="social-visual"><img src={socialAsset.url} alt="Sumit Sharma's 2K plus followers celebration" width={1672} height={941} loading="lazy" /></Reveal><Reveal className="social-copy"><SectionHeading label="@fitnesswithsumit__" title="Follow the fitness journey" text="Stay consistent. Stay motivated. Keep growing." align="left" /><strong>2K+ <span>followers</span></strong><div className="button-row"><Button asChild><a href={business.instagram} target="_blank" rel="noreferrer"><Instagram /> Instagram</a></Button><Button variant="outline" asChild><a href={business.youtube} target="_blank" rel="noreferrer"><Youtube /> YouTube</a></Button></div></Reveal></div></section>;
+  return <section className="section social-section"><div className="page-shell social-grid"><Reveal className="social-visual"><img src={socialImage} alt="Sumit Sharma's 2K plus followers celebration" width={1672} height={941} loading="lazy" /></Reveal><Reveal className="social-copy"><SectionHeading label="@fitnesswithsumit__" title="Follow the fitness journey" text="Stay consistent. Stay motivated. Keep growing." align="left" /><strong>2K+ <span>followers</span></strong><div className="button-row"><Button asChild><a href={business.instagram} target="_blank" rel="noreferrer"><Instagram /> Instagram</a></Button><Button variant="outline" asChild><a href={business.youtube} target="_blank" rel="noreferrer"><Youtube /> YouTube</a></Button></div></Reveal></div></section>;
 }
 
 function FinalCTA() {
